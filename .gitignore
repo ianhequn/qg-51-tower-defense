@@ -1,0 +1,13 @@
+Listings/
+Objects/
+*.lst
+*.obj
+*.hex
+*.map
+*.lnp
+*.m51
+*.uvgui.*
+*.uvoptx
+*.bak
+__pycache__/
+.DS_Store
